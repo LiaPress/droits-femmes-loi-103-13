@@ -1,0 +1,88 @@
+/* Theme for the overview page of `liaex -f project` – colours of the course
+   (Visual Identity in journal.md: olive, terracotta, warm paper).
+   Loaded from project.yaml:  link: theme.css   (copied next to the page)
+   Change the variables below, or override them in `style:` of project.yaml.
+   The page is built with Bootstrap 5.0.2. */
+
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;600&family=Noto+Sans+Arabic:wght@400;600&display=swap');
+
+:root {
+  --accent: #4F5B2E;          /* olive: buttons, tags, links, search button */
+  --accent-dark: #3B4422;     /* hover */
+  --warm: #A64D29;            /* terracotta: group headings, highlights */
+  --hero-from: rgba(79, 91, 46, .92);     /* gradient over the header image */
+  --hero-to: rgba(43, 38, 34, .62);
+  --paper: #FAF6EE;           /* page background */
+  --card: #ffffff;            /* card background */
+  --ink: #2B2622;             /* text, footer background */
+  --muted: #5E5650;
+  --radius: 14px;
+  --font-head: 'Fraunces', Georgia, serif;
+  --font-body: 'Inter', 'Noto Sans Arabic', system-ui, sans-serif;
+}
+
+body { font-family: var(--font-body); color: var(--ink); background: var(--paper); }
+h1, .card-title, .col-12 > .card > .card-header { font-family: var(--font-head); }
+
+/* header: title, comment, category filter; `logo:` is its background image */
+main > .container-fluid { position: relative; min-height: 360px; display: flex; align-items: center; }
+main > .container-fluid::before { content: ""; position: absolute; inset: 0;
+  background: linear-gradient(120deg, var(--hero-from), var(--hero-to)); }
+main > .container-fluid > section { position: relative; color: #fff; }
+main > .container-fluid h1 { font-weight: 600 !important; font-size: clamp(2.2rem, 5vw, 3.4rem); }
+main > .container-fluid .lead { color: rgba(255, 255, 255, .88) !important; }
+#categorySelect { border: 0; border-radius: 999px; padding-left: 1.2rem; }
+#chipsContainer .badge { background: #fff !important; color: var(--accent); text-transform: capitalize; }
+
+/* course cards */
+.album.bg-light { background: var(--paper) !important; }
+.card { border: 0; border-radius: var(--radius); overflow: hidden; background: var(--card);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, .08) !important; transition: transform .15s, box-shadow .15s; }
+.card:hover { transform: translateY(-3px); box-shadow: 0 10px 26px rgba(0, 0, 0, .14) !important; }
+.card-img-top { height: auto !important; aspect-ratio: 16 / 9; }
+.card:not(:has(.card-img-top)):not(.col-12 > .card) { border-top: 6px solid var(--accent); }
+.card-body a.stretched-link { text-decoration: none; color: var(--ink); }
+.card:hover .card-title { color: var(--accent); }
+.card-title { font-size: 1.25rem; }
+.card-text { color: var(--muted); }
+.card .badge.bg-light { background: color-mix(in srgb, var(--accent) 12%, white) !important;
+  color: var(--accent-dark) !important; font-weight: 600; }
+.card-footer { background: var(--card); border-top: 0; padding-bottom: 1rem; }
+
+/* download menu */
+.btn-secondary { background: var(--accent); border-color: var(--accent); border-radius: 999px; padding: .3rem 1rem; }
+.btn-secondary:hover, .btn-secondary:focus, .btn-secondary.show { background: var(--accent-dark); border-color: var(--accent-dark); }
+.dropdown-menu { border: 0; border-radius: 10px; box-shadow: 0 8px 24px rgba(0, 0, 0, .15); }
+.dropdown-item:active { background: var(--accent); }
+
+/* groups (`collection` inside `collection`) */
+.col-12 > .card { background: transparent; box-shadow: none !important; margin-top: 2rem; }
+.col-12 > .card:hover { transform: none; }
+.col-12 > .card > .card-header { background: transparent; border: 0; font-size: 1.7rem; padding-left: 0; }
+.col-12 > .card > .card-body { padding-left: 0; padding-right: 0; }
+.col-12 > .card > .card-body > .card-text { color: var(--muted); }
+
+/* search (--project-search) */
+#searchFab { background: var(--accent) !important; }
+.search-highlight { background: color-mix(in srgb, var(--accent) 25%, transparent); }
+
+/* footer */
+footer { background: var(--ink); color: #cbd2d9 !important; padding: 2rem 0 !important; }
+footer a { color: color-mix(in srgb, var(--accent) 45%, white); }
+
+/* language groups: anchors for the navbar, terracotta heading with a rule */
+.col-12:has(> .lang-anchor) { margin-top: 0; padding-top: 0; height: 0; }
+.lang-anchor { display: block; scroll-margin-top: 4.5rem; }
+.col-12 > .card > .card-header { color: var(--warm); border-bottom: 2px solid color-mix(in srgb, var(--warm) 35%, transparent) !important;
+  padding-bottom: .4rem; margin-bottom: .4rem; }
+@media (min-width: 992px) {   /* three modules side by side */
+  .col-12 > .card .row > .col-lg-3 { flex: 0 0 33.333%; max-width: 33.333%; }
+}
+.card-img-top { background-color: color-mix(in srgb, var(--accent) 20%, var(--paper)); }
+
+/* Arabic group right to left */
+.col-12:has(> #arabic) + .col-12 > .card { direction: rtl; text-align: right; }
+.col-12:has(> #arabic) + .col-12 > .card,
+.col-12:has(> #arabic) + .col-12 > .card .card-title { font-family: 'Noto Sans Arabic', var(--font-body); }
+.col-12:has(> #arabic) + .col-12 > .card > .card-header { font-size: 1.8rem; }
+.col-12:has(> #arabic) + .col-12 .dropdown-menu { text-align: right; }
