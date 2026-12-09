@@ -17,7 +17,7 @@ translation: German README.md
 
 # Law 103-13
 
-![A quiet street in Fès with a blue-green school gate and a tree in the morning light.](assets/images/hintergrund-salmas-schule.png)
+![A quiet street in Fès with a blue-green school gate and a tree in the morning light.](assets/images/hintergrund-salmas-schule.jpg)
 
                                  --{{0}}--
 Welcome to Module 2. You will meet Salma, a teacher who is being threatened after her divorce. Using her case, Samira Bennani explains what Law 103-13 means for your work. You are on duty as Rachid with the gendarmerie or as Nadia with the police. The module takes about eight minutes, followed by a quiz with six questions. The topic is threats after a separation, but no violence is shown. You can pause at any time. And if you are affected yourself: you are not alone. The psychological service of your institution offers confidential support, and women’s counselling centres can help as well.
@@ -45,8 +45,8 @@ story modul2-en "Salma – Module 2"
 lang en-GB
 option tts=on dim=on hint=on
 // Samira and the protect symbol come from Module 1 and are stored locally in the learning package.
-bg   empfang assets/images/hintergrund-empfang-schichtende.png alt="View across the desk to the empty visitor’s chair. Late sunlight falls through the window into the reception area."
-bg   stadt   assets/images/hintergrund-salmas-schule.png       alt="A quiet street in Fès with a blue-green school gate and a tree in the morning light."
+bg   empfang assets/images/hintergrund-empfang-schichtende.jpg alt="View across the desk to the empty visitor’s chair. Late sunlight falls through the window into the reception area."
+bg   stadt   assets/images/hintergrund-salmas-schule.jpg       alt="A quiet street in Fès with a blue-green school gate and a tree in the morning light."
 image schuetzen_symbol assets/images/symbol-schuetzen.png type=courseimage height=0.24 y=0.39 alt="Symbol for protect: a shield"
 char samira  "Samira Bennani" type=courseportrait portrait=samira height=0.85 idle=none color=#2f6f8f voice="en-GB Female"
 char salma   "Salma"          assets/images/figur-salma.png talk=assets/images/figur-salma-talk.png blink=assets/images/figur-salma-blink.png height=0.82 idle=none color=#a64d29 voice="en-GB Female" pitch=1.05

@@ -17,7 +17,7 @@ translation: Arabe    README.ar.md
 
 # Loi 103-13
 
-![Une rue calme de Fès, avec un portail d’école bleu-vert et un arbre dans la lumière du matin.](assets/images/hintergrund-salmas-schule.png)
+![Une rue calme de Fès, avec un portail d’école bleu-vert et un arbre dans la lumière du matin.](assets/images/hintergrund-salmas-schule.jpg)
 
                                  --{{0}}--
 Bienvenue dans le module 2. Vous faites la connaissance de Salma, une enseignante menacée après son divorce. À partir de son cas, Samira Bennani explique ce que la loi 103-13 signifie pour votre service. Vous êtes de service en tant que Rachid à la gendarmerie ou en tant que Nadia à la police. Le module dure environ huit minutes, puis vient un quiz de six questions. Il est question de menaces après une séparation, mais aucune violence n’est montrée. Vous pouvez faire une pause à tout moment. Et si vous êtes vous-même concernée ou concerné : personne ne devrait porter cela seul. Le service psychologique de votre institution offre un soutien confidentiel ; les centres d’écoute pour femmes peuvent aussi vous aider.
@@ -45,8 +45,8 @@ story modul2-fr "Salma – Module 2"
 lang fr-FR
 option tts=on dim=on hint=on
 // Samira et le symbole de protection viennent du module 1 et se trouvent en local dans le paquet de cours.
-bg   empfang assets/images/hintergrund-empfang-schichtende.png alt="Vue par-dessus le bureau sur la chaise vide des visiteurs. La lumière de fin d’après-midi entre par la fenêtre dans l’accueil."
-bg   stadt   assets/images/hintergrund-salmas-schule.png       alt="Une rue calme de Fès, avec un portail d’école bleu-vert et un arbre dans la lumière du matin."
+bg   empfang assets/images/hintergrund-empfang-schichtende.jpg alt="Vue par-dessus le bureau sur la chaise vide des visiteurs. La lumière de fin d’après-midi entre par la fenêtre dans l’accueil."
+bg   stadt   assets/images/hintergrund-salmas-schule.jpg       alt="Une rue calme de Fès, avec un portail d’école bleu-vert et un arbre dans la lumière du matin."
 image schuetzen_symbol assets/images/symbol-schuetzen.png type=courseimage height=0.24 y=0.39 alt="Symbole de protéger : un bouclier"
 char samira  "Samira Bennani" type=courseportrait portrait=samira height=0.85 idle=none color=#2f6f8f voice="fr-FR Female"
 char salma   "Salma"          assets/images/figur-salma.png talk=assets/images/figur-salma-talk.png blink=assets/images/figur-salma-blink.png height=0.82 idle=none color=#a64d29 voice="fr-FR Female" pitch=1.05

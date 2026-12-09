@@ -18,7 +18,7 @@ translation: الإنجليزية README.en.md
 
 # التكفل في الممارسة اليومية
 
-![مكتب وكرسي زوار فارغ في قاعة استقبال بمركز، تضيئها إنارة دافئة. خارج النافذة يحلّ الغسق.](assets/images/hintergrund-empfang-abend.png)
+![مكتب وكرسي زوار فارغ في قاعة استقبال بمركز، تضيئها إنارة دافئة. خارج النافذة يحلّ الغسق.](assets/images/hintergrund-empfang-abend.jpg)
 
                                  --{{0}}--
 مرحبًا بكم في الوحدة الثالثة. ستتعرّفون على إيمان. تأتي مساءً مع أخيها إلى المركز. أنتم في الخدمة، في دور رشيد في الدرك أو في دور نادية في الشرطة، وتقرّرون ما سيحدث بعد ذلك. تستغرق الوحدة نحو ثماني دقائق، ثم يليها اختبار من ستة أسئلة. يتناول الموضوع العنف الزوجي. تحكي امرأة أن زوجها ضغط على عنقها وهدّدها بالقتل. لا يُعرض أي عنف. يمكنكم التوقف في أي وقت. وإذا كنتم أنتم أنفسكم معنيين بذلك: لستم وحدكم. تقدّم مصلحة الدعم النفسي في مؤسستكم دعمًا سريًا، كما تساعد مراكز الاستماع للنساء ورقم المساعدة الهاتفية للنساء 8350.
@@ -47,9 +47,9 @@ story modul3-ar "إيمان – الوحدة 3"
 lang ar
 option tts=on dim=on hint=on dir=rtl
 // Samira und die Symbole stammen aus Modul 1 und liegen lokal im Lernpaket.
-bg   empfang   assets/images/hintergrund-empfang-abend.png       alt="منظر من فوق المكتب نحو كرسي الزوار. في الداخل ضوء دافئ، وفي الخارج يحلّ الغسق."
-bg   gespraech assets/images/hintergrund-gespraechsraum-abend.png alt="غرفة مقابلة هادئة بباب مغلق وكرسيين وإبريق ماء. ومن النافذة تظهر سماء المساء."
-bg   stadt     assets/images/hintergrund-imanes-quartier.png     alt="زقاق هادئ في ضوء الصباح، فيه دكان صغير ومظلة بلون أزرق مخضرّ."
+bg   empfang   assets/images/hintergrund-empfang-abend.jpg       alt="منظر من فوق المكتب نحو كرسي الزوار. في الداخل ضوء دافئ، وفي الخارج يحلّ الغسق."
+bg   gespraech assets/images/hintergrund-gespraechsraum-abend.jpg alt="غرفة مقابلة هادئة بباب مغلق وكرسيين وإبريق ماء. ومن النافذة تظهر سماء المساء."
+bg   stadt     assets/images/hintergrund-imanes-quartier.jpg     alt="زقاق هادئ في ضوء الصباح، فيه دكان صغير ومظلة بلون أزرق مخضرّ."
 image achten_symbol         assets/images/symbol-achten.png         type=courseimage height=0.24 y=0.39 alt="رمز الاحترام: يد مفتوحة"
 image schuetzen_symbol      assets/images/symbol-schuetzen.png      type=courseimage height=0.24 y=0.39 alt="رمز الحماية: درع"
 image gewaehrleisten_symbol assets/images/symbol-gewaehrleisten.png type=courseimage height=0.24 y=0.39 alt="رمز الضمان: باب مفتوح يدخل منه الضوء"

@@ -2,7 +2,7 @@
 
 > **Démo** – Aperçu d’un cours en autoformation. Il présente les trois modules en quatre langues : français, arabe, anglais et allemand. Les modules ont été écrits en allemand ; les versions traduites sont des premières versions, sans relecture professionnelle.
 
-[![Image de titre du module 1 : un bureau dans un poste ; de l’autre côté, une chaise vide dans la lumière chaude du matin ; par la fenêtre, une oliveraie](materials/1-menschen-und-frauenrechte/assets/images/titelbild.png)](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaPress/droits-femmes-loi-103-13/main/materials/1-menschen-und-frauenrechte/README.fr.md)
+[![Image de titre du module 1 : un bureau dans un poste ; de l’autre côté, une chaise vide dans la lumière chaude du matin ; par la fenêtre, une oliveraie](materials/1-menschen-und-frauenrechte/assets/images/titelbild.jpg)](https://liascript.github.io/course/?https://raw.githubusercontent.com/LiaPress/droits-femmes-loi-103-13/main/materials/1-menschen-und-frauenrechte/README.fr.md)
 
 **▶ Ouvrir les modules dans LiaScript :**
 

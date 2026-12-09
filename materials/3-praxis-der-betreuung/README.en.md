@@ -17,7 +17,7 @@ translation: German README.md
 
 # Support in Practice
 
-![A desk and an empty visitor’s chair in the warmly lit reception area of a station. Dusk is falling outside the window.](assets/images/hintergrund-empfang-abend.png)
+![A desk and an empty visitor’s chair in the warmly lit reception area of a station. Dusk is falling outside the window.](assets/images/hintergrund-empfang-abend.jpg)
 
                                  --{{0}}--
 Welcome to Module 3. You will meet Imane. She comes to the station in the evening with her brother. You are on duty as Rachid with the gendarmerie or as Nadia with the police, and you decide what happens next. The module takes about eight minutes, followed by a quiz with six questions. The topic is violence within marriage. A woman says that her husband choked her and threatened to kill her. No violence is shown. You can pause at any time. And if you are affected yourself: you are not alone. The psychological service of your institution offers confidential support, and women’s counselling centres and the women’s helpline 8350 can help as well.
@@ -46,9 +46,9 @@ story modul3-en "Imane – Module 3"
 lang en-GB
 option tts=on dim=on hint=on
 // Samira and the symbols come from Module 1 and are stored locally in the learning package.
-bg   empfang   assets/images/hintergrund-empfang-abend.png       alt="View across the desk to the visitor’s chair. Inside, a warm light is on; outside, dusk is falling."
-bg   gespraech assets/images/hintergrund-gespraechsraum-abend.png alt="A quiet interview room with a closed door, two chairs and a water carafe. The evening sky can be seen through the window."
-bg   stadt     assets/images/hintergrund-imanes-quartier.png     alt="A quiet lane in the morning light with a small shop and a blue-green awning."
+bg   empfang   assets/images/hintergrund-empfang-abend.jpg       alt="View across the desk to the visitor’s chair. Inside, a warm light is on; outside, dusk is falling."
+bg   gespraech assets/images/hintergrund-gespraechsraum-abend.jpg alt="A quiet interview room with a closed door, two chairs and a water carafe. The evening sky can be seen through the window."
+bg   stadt     assets/images/hintergrund-imanes-quartier.jpg     alt="A quiet lane in the morning light with a small shop and a blue-green awning."
 image achten_symbol         assets/images/symbol-achten.png         type=courseimage height=0.24 y=0.39 alt="Symbol for respect: an open hand"
 image schuetzen_symbol      assets/images/symbol-schuetzen.png      type=courseimage height=0.24 y=0.39 alt="Symbol for protect: a shield"
 image gewaehrleisten_symbol assets/images/symbol-gewaehrleisten.png type=courseimage height=0.24 y=0.39 alt="Symbol for fulfil: an open door with light"

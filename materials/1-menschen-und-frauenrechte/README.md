@@ -18,7 +18,7 @@ translation: Französisch README.fr.md
 
 # Menschen- und Frauenrechte
 
-![Ein Schreibtisch in einer Dienststelle, auf der anderen Seite ein leerer Stuhl im warmen Morgenlicht, durch das Fenster ein Olivenhain.](assets/images/titelbild.png)
+![Ein Schreibtisch in einer Dienststelle, auf der anderen Seite ein leerer Stuhl im warmen Morgenlicht, durch das Fenster ein Olivenhain.](assets/images/titelbild.jpg)
 
                                  --{{0}}--
 Willkommen zu Modul 1. Sie begleiten Khadija, eine Frau, die vor einigen Jahren auf eine Wache kam. Sie selbst tun Dienst, als Rachid oder als Nadia, und treffen drei Entscheidungen. Ein Durchlauf dauert etwa acht Minuten, danach folgt ein Quiz mit sechs Fragen. Es geht um Gewalt in der Familie, gezeigt wird aber keine Gewalt. Sie können jederzeit anhalten. Und wenn Sie selbst betroffen sind: Sie sind nicht allein. Vertrauliche Hilfe bietet der psychologische Dienst Ihrer Institution, außerdem helfen Beratungsstellen für Frauen.
@@ -45,11 +45,11 @@ Die Geschichte beginnt auf der Seite „Khadijas Geschichte“.
 story modul1 "Khadija – Modul 1"
 lang de-DE
 option tts=on dim=on hint=on
-bg   empfang     assets/images/hintergrund-empfang.png        alt="Blick über Ihren Schreibtisch in den Empfangsbereich einer Dienststelle: ein leerer Stuhl, ein Glas Tee, ein Fenster mit Tageslicht"
-bg   gespraech   assets/images/hintergrund-gespraechsraum.png alt="Ein ruhiger Gesprächsraum mit kleinem Tisch, zwei Stühlen, einer Pflanze und einem Fenster mit warmem Licht"
-bg   dorf        assets/images/hintergrund-olivenhain.png     alt="Ein Olivenhain in den Hügeln bei Sefrou, im Hintergrund ein kleines Dorf im Morgenlicht"
-bg   kooperative assets/images/hintergrund-kooperative.png    alt="Der helle Raum einer Frauenkooperative mit Olivenöl, Regalen und einem großen Tisch"
-bg   stadt       assets/images/hintergrund-stadt-schule.png   alt="Eine ruhige Straße in einer Stadt mit dem Eingang einer Schule am Morgen"
+bg   empfang     assets/images/hintergrund-empfang.jpg        alt="Blick über Ihren Schreibtisch in den Empfangsbereich einer Dienststelle: ein leerer Stuhl, ein Glas Tee, ein Fenster mit Tageslicht"
+bg   gespraech   assets/images/hintergrund-gespraechsraum.jpg alt="Ein ruhiger Gesprächsraum mit kleinem Tisch, zwei Stühlen, einer Pflanze und einem Fenster mit warmem Licht"
+bg   dorf        assets/images/hintergrund-olivenhain.jpg     alt="Ein Olivenhain in den Hügeln bei Sefrou, im Hintergrund ein kleines Dorf im Morgenlicht"
+bg   kooperative assets/images/hintergrund-kooperative.jpg    alt="Der helle Raum einer Frauenkooperative mit Olivenöl, Regalen und einem großen Tisch"
+bg   stadt       assets/images/hintergrund-stadt-schule.jpg   alt="Eine ruhige Straße in einer Stadt mit dem Eingang einer Schule am Morgen"
 image achten_symbol        assets/images/symbol-achten.png        type=courseimage height=0.24 y=0.39 alt="Symbol für achten: eine offene Hand"
 image schuetzen_symbol     assets/images/symbol-schuetzen.png     type=courseimage height=0.24 y=0.39 alt="Symbol für schützen: ein Schutzschild"
 image gewaehrleisten_symbol assets/images/symbol-gewaehrleisten.png type=courseimage height=0.24 y=0.39 alt="Symbol für gewährleisten: eine offene Tür mit Licht"

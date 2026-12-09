@@ -17,7 +17,7 @@ translation: Französisch README.fr.md
 
 # Gesetz 103-13
 
-![Eine ruhige Straße in Fès mit einem blaugrünen Schultor und einem Baum im Morgenlicht.](assets/images/hintergrund-salmas-schule.png)
+![Eine ruhige Straße in Fès mit einem blaugrünen Schultor und einem Baum im Morgenlicht.](assets/images/hintergrund-salmas-schule.jpg)
 
                                  --{{0}}--
 Willkommen zu Modul 2. Sie lernen Salma kennen, eine Lehrerin, die nach ihrer Scheidung bedroht wird. An ihrem Fall erklärt Samira Bennani, was das Gesetz 103-13 für Ihren Dienst bedeutet. Sie tun Dienst als Rachid bei der Gendarmerie oder als Nadia bei der Polizei. Das Modul dauert etwa acht Minuten, danach folgt ein Quiz mit sechs Fragen. Es geht um Drohungen nach einer Trennung, gezeigt wird aber keine Gewalt. Sie können jederzeit anhalten. Und wenn Sie selbst betroffen sind: Sie sind nicht allein. Vertrauliche Hilfe bietet der psychologische Dienst Ihrer Institution, außerdem helfen Beratungsstellen für Frauen.
@@ -45,8 +45,8 @@ story modul2 "Salma – Modul 2"
 lang de-DE
 option tts=on dim=on hint=on
 // Samira und das Schutzsymbol stammen aus Modul 1 und liegen lokal im Lernpaket.
-bg   empfang assets/images/hintergrund-empfang-schichtende.png alt="Blick über den Schreibtisch zum leeren Besucherstuhl. Spätes Sonnenlicht fällt durch das Fenster in den Empfang."
-bg   stadt   assets/images/hintergrund-salmas-schule.png       alt="Eine ruhige Straße in Fès mit einem blaugrünen Schultor und einem Baum im Morgenlicht."
+bg   empfang assets/images/hintergrund-empfang-schichtende.jpg alt="Blick über den Schreibtisch zum leeren Besucherstuhl. Spätes Sonnenlicht fällt durch das Fenster in den Empfang."
+bg   stadt   assets/images/hintergrund-salmas-schule.jpg       alt="Eine ruhige Straße in Fès mit einem blaugrünen Schultor und einem Baum im Morgenlicht."
 image schuetzen_symbol assets/images/symbol-schuetzen.png type=courseimage height=0.24 y=0.39 alt="Symbol für schützen: ein Schutzschild"
 char samira  "Samira Bennani" type=courseportrait portrait=samira height=0.85 idle=none color=#2f6f8f voice="de-DE Female"
 char salma   "Salma"          assets/images/figur-salma.png talk=assets/images/figur-salma-talk.png blink=assets/images/figur-salma-blink.png height=0.82 idle=none color=#a64d29 voice="de-DE Female" pitch=1.05

@@ -17,7 +17,7 @@ translation: German README.md
 
 # Human Rights and Women’s Rights
 
-![A desk at a police or gendarmerie station; on the other side, an empty chair in warm morning light; through the window, an olive grove.](assets/images/titelbild.png)
+![A desk at a police or gendarmerie station; on the other side, an empty chair in warm morning light; through the window, an olive grove.](assets/images/titelbild.jpg)
 
                                  --{{0}}--
 Welcome to Module 1. You will accompany Khadija, a woman who came to a station a few years ago. You are on duty yourself, as Rachid or as Nadia, and you make three decisions. One run takes about eight minutes, followed by a quiz with six questions. The topic is violence within the family, but no violence is shown. You can pause at any time. And if you are affected yourself: you are not alone. The psychological service of your institution offers confidential support, and women’s counselling centres can help as well.
@@ -44,11 +44,11 @@ The story begins on the page “Khadija’s story”.
 story modul1-en "Khadija – Module 1"
 lang en-GB
 option tts=on dim=on hint=on
-bg   empfang     assets/images/hintergrund-empfang.png        alt="View across your desk into the reception area of a station: an empty chair, a glass of tea, a window with daylight"
-bg   gespraech   assets/images/hintergrund-gespraechsraum.png alt="A quiet interview room with a small table, two chairs, a plant and a window with warm light"
-bg   dorf        assets/images/hintergrund-olivenhain.png     alt="An olive grove in the hills near Sefrou, a small village in the morning light in the background"
-bg   kooperative assets/images/hintergrund-kooperative.png    alt="The bright room of a women’s cooperative with olive oil, shelves and a large table"
-bg   stadt       assets/images/hintergrund-stadt-schule.png   alt="A quiet street in a town with the entrance of a school in the morning"
+bg   empfang     assets/images/hintergrund-empfang.jpg        alt="View across your desk into the reception area of a station: an empty chair, a glass of tea, a window with daylight"
+bg   gespraech   assets/images/hintergrund-gespraechsraum.jpg alt="A quiet interview room with a small table, two chairs, a plant and a window with warm light"
+bg   dorf        assets/images/hintergrund-olivenhain.jpg     alt="An olive grove in the hills near Sefrou, a small village in the morning light in the background"
+bg   kooperative assets/images/hintergrund-kooperative.jpg    alt="The bright room of a women’s cooperative with olive oil, shelves and a large table"
+bg   stadt       assets/images/hintergrund-stadt-schule.jpg   alt="A quiet street in a town with the entrance of a school in the morning"
 image achten_symbol        assets/images/symbol-achten.png        type=courseimage height=0.24 y=0.39 alt="Symbol for respect: an open hand"
 image schuetzen_symbol     assets/images/symbol-schuetzen.png     type=courseimage height=0.24 y=0.39 alt="Symbol for protect: a shield"
 image gewaehrleisten_symbol assets/images/symbol-gewaehrleisten.png type=courseimage height=0.24 y=0.39 alt="Symbol for fulfil: an open door with light"

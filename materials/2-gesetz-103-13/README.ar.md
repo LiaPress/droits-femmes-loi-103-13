@@ -18,7 +18,7 @@ translation: الإنجليزية README.en.md
 
 # القانون 103.13
 
-![شارع هادئ في فاس، فيه باب مدرسة بلون أزرق مخضرّ وشجرة في ضوء الصباح.](assets/images/hintergrund-salmas-schule.png)
+![شارع هادئ في فاس، فيه باب مدرسة بلون أزرق مخضرّ وشجرة في ضوء الصباح.](assets/images/hintergrund-salmas-schule.jpg)
 
                                  --{{0}}--
 مرحبًا بكم في الوحدة الثانية. ستتعرّفون على سلمى، وهي أستاذة تتعرّض للتهديد بعد طلاقها. من خلال حالتها تشرح سميرة بناني ما يعنيه القانون 103.13 لعملكم. أنتم في الخدمة، في دور رشيد في الدرك أو في دور نادية في الشرطة. تستغرق الوحدة نحو ثماني دقائق، ثم يليها اختبار من ستة أسئلة. يتناول الموضوع تهديدات بعد انفصال، لكن لا يُعرض أي عنف. يمكنكم التوقف في أي وقت. وإذا كنتم أنتم أنفسكم معنيين بذلك: لستم وحدكم. تقدّم مصلحة الدعم النفسي في مؤسستكم دعمًا سريًا، كما تساعد مراكز الاستماع للنساء.
@@ -46,8 +46,8 @@ story modul2-ar "سلمى – الوحدة 2"
 lang ar
 option tts=on dim=on hint=on dir=rtl
 // Samira und das Schutzsymbol stammen aus Modul 1 und liegen lokal im Lernpaket.
-bg   empfang assets/images/hintergrund-empfang-schichtende.png alt="منظر من فوق المكتب نحو كرسي الزوار الفارغ. ضوء شمس آخر النهار يدخل من النافذة إلى قاعة الاستقبال."
-bg   stadt   assets/images/hintergrund-salmas-schule.png       alt="شارع هادئ في فاس، فيه باب مدرسة بلون أزرق مخضرّ وشجرة في ضوء الصباح."
+bg   empfang assets/images/hintergrund-empfang-schichtende.jpg alt="منظر من فوق المكتب نحو كرسي الزوار الفارغ. ضوء شمس آخر النهار يدخل من النافذة إلى قاعة الاستقبال."
+bg   stadt   assets/images/hintergrund-salmas-schule.jpg       alt="شارع هادئ في فاس، فيه باب مدرسة بلون أزرق مخضرّ وشجرة في ضوء الصباح."
 image schuetzen_symbol assets/images/symbol-schuetzen.png type=courseimage height=0.24 y=0.39 alt="رمز الحماية: درع"
 char samira  "سميرة بناني" type=courseportrait portrait=samira height=0.85 idle=none color=#2f6f8f voice="ar-MA Female"
 char salma   "سلمى"          assets/images/figur-salma.png talk=assets/images/figur-salma-talk.png blink=assets/images/figur-salma-blink.png height=0.82 idle=none color=#a64d29 voice="ar-MA Female" pitch=1.05

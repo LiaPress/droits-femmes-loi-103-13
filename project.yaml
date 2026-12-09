@@ -1,0 +1,155 @@
+# Overview page of the course in four languages, with downloads per module.
+# Built and deployed by .github/workflows/deploy-project.yml (branch main → gh-pages).
+# Local preview without downloads:
+#   npx @liascript/exporter -i project.yaml -f project -o /tmp/lia-site/index --project-search
+
+title: Droits humains, droits des femmes et Loi 103-13
+
+comment: >
+  Demo · English · العربية · Français · Deutsch<br>
+  Interactive scenes, quizzes and read-aloud – ready for Moodle and other learning platforms.
+
+logo: https://raw.githubusercontent.com/LiaPress/droits-femmes-loi-103-13/main/materials/1-menschen-und-frauenrechte/assets/images/titelbild.jpg
+icon: https://liascript.github.io/favicon.ico
+
+navbar:
+  brand: LiaPress
+  background: "#4F5B2E"
+  theme: dark
+  links:
+    - label: English
+      url: "#english"
+    - label: العربية
+      url: "#arabic"
+    - label: Français
+      url: "#francais"
+    - label: Deutsch
+      url: "#deutsch"
+    - label: GitHub
+      url: https://github.com/LiaPress/droits-femmes-loi-103-13
+
+meta:
+  title: Droits humains, droits des femmes et Loi 103-13
+  description: Self-paced course in four languages for police and gendarmerie officers in Morocco who receive women affected by violence.
+
+link: theme.css
+
+footer: >
+  © 2026 André Dietrich ·
+  <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a> ·
+  Made with <a href="https://liascript.github.io">LiaScript</a>
+
+collection:
+
+  # ---------------------------------------------------------------- English
+  - html: <span id="english" class="lang-anchor"></span>
+  - title: English
+    comment: >
+      Self-paced course for police and gendarmerie officers in Morocco who receive
+      women affected by violence. Three modules of about eight minutes each, every one
+      with a final quiz. Draft translation from German, not professionally reviewed.
+    grid: true
+    collection:
+      - url: https://raw.githubusercontent.com/LiaPress/droits-femmes-loi-103-13/main/materials/1-menschen-und-frauenrechte/README.en.md
+        path: materials/1-menschen-und-frauenrechte
+        title: "Module 1 · Human Rights and Women’s Rights"
+        comment: Accompany Khadija, who came to a station years ago. As Rachid or Nadia you make three decisions – each one has consequences. About 8 minutes, then a quiz with 6 questions.
+        logo: https://raw.githubusercontent.com/LiaPress/droits-femmes-loi-103-13/main/materials/1-menschen-und-frauenrechte/assets/images/modul-logo.jpg
+        tags: [English]
+      - url: https://raw.githubusercontent.com/LiaPress/droits-femmes-loi-103-13/main/materials/2-gesetz-103-13/README.en.md
+        path: materials/2-gesetz-103-13
+        title: "Module 2 · Law 103-13"
+        comment: Salma, a teacher, is threatened after her divorce. Using her case, Samira Bennani explains what Law 103-13 means for police and gendarmerie work. About 8 minutes, then a quiz.
+        logo: https://raw.githubusercontent.com/LiaPress/droits-femmes-loi-103-13/main/materials/2-gesetz-103-13/assets/images/modul-logo.jpg
+        tags: [English]
+      - url: https://raw.githubusercontent.com/LiaPress/droits-femmes-loi-103-13/main/materials/3-praxis-der-betreuung/README.en.md
+        path: materials/3-praxis-der-betreuung
+        title: "Module 3 · Support in Practice"
+        comment: One evening Imane comes to the station with her brother. You decide what happens next – listening, protection, referral. About 8 minutes, then a quiz.
+        logo: https://raw.githubusercontent.com/LiaPress/droits-femmes-loi-103-13/main/materials/3-praxis-der-betreuung/assets/images/modul-logo.jpg
+        tags: [English]
+
+  # ----------------------------------------------------------------- Arabic
+  - html: <span id="arabic" class="lang-anchor"></span>
+  - title: العربية
+    comment: >
+      دورة للتعلم الذاتي لفائدة موظفات وموظفي الشرطة والدرك في المغرب الذين يستقبلون
+      نساء تعرّضن للعنف. ثلاث وحدات، مدة كل منها نحو ثماني دقائق، تنتهي كل واحدة باختبار.
+      مسودة ترجمة عن الألمانية، دون مراجعة مهنية.
+    grid: true
+    collection:
+      - url: https://raw.githubusercontent.com/LiaPress/droits-femmes-loi-103-13/main/materials/1-menschen-und-frauenrechte/README.ar.md
+        path: materials/1-menschen-und-frauenrechte
+        title: "الوحدة 1 · حقوق الإنسان وحقوق المرأة"
+        comment: رافقوا خديجة التي جاءت قبل سنوات إلى أحد المراكز. في دور رشيد أو نادية تتخذون ثلاثة قرارات، لكل منها عواقبه. نحو 8 دقائق، ثم اختبار من 6 أسئلة.
+        logo: https://raw.githubusercontent.com/LiaPress/droits-femmes-loi-103-13/main/materials/1-menschen-und-frauenrechte/assets/images/modul-logo.jpg
+        tags: [العربية]
+      - url: https://raw.githubusercontent.com/LiaPress/droits-femmes-loi-103-13/main/materials/2-gesetz-103-13/README.ar.md
+        path: materials/2-gesetz-103-13
+        title: "الوحدة 2 · القانون 103.13"
+        comment: سلمى أستاذة تتعرّض للتهديد بعد طلاقها. انطلاقًا من حالتها تشرح سميرة بناني ما يعنيه القانون 103.13 لعمل الشرطة والدرك. نحو 8 دقائق، ثم اختبار.
+        logo: https://raw.githubusercontent.com/LiaPress/droits-femmes-loi-103-13/main/materials/2-gesetz-103-13/assets/images/modul-logo.jpg
+        tags: [العربية]
+      - url: https://raw.githubusercontent.com/LiaPress/droits-femmes-loi-103-13/main/materials/3-praxis-der-betreuung/README.ar.md
+        path: materials/3-praxis-der-betreuung
+        title: "الوحدة 3 · التكفل في الممارسة اليومية"
+        comment: تأتي إيمان مساءً إلى المركز مع أخيها. أنتم تقرّرون ما يحدث بعد ذلك – الاستماع، الحماية، التوجيه. نحو 8 دقائق، ثم اختبار.
+        logo: https://raw.githubusercontent.com/LiaPress/droits-femmes-loi-103-13/main/materials/3-praxis-der-betreuung/assets/images/modul-logo.jpg
+        tags: [العربية]
+
+  # ----------------------------------------------------------------- French
+  - html: <span id="francais" class="lang-anchor"></span>
+  - title: Français
+    comment: >
+      Cours en autoformation pour les agentes et agents de la police et de la gendarmerie
+      au Maroc qui reçoivent des femmes victimes de violence. Trois modules d’environ huit
+      minutes, chacun avec un quiz final. Première version traduite de l’allemand, sans
+      relecture professionnelle.
+    grid: true
+    collection:
+      - url: https://raw.githubusercontent.com/LiaPress/droits-femmes-loi-103-13/main/materials/1-menschen-und-frauenrechte/README.fr.md
+        path: materials/1-menschen-und-frauenrechte
+        title: "Module 1 · Droits humains et droits des femmes"
+        comment: Accompagnez Khadija, venue il y a quelques années dans un poste. En tant que Rachid ou Nadia, vous prenez trois décisions, chacune avec des conséquences. Environ 8 minutes, puis un quiz de 6 questions.
+        logo: https://raw.githubusercontent.com/LiaPress/droits-femmes-loi-103-13/main/materials/1-menschen-und-frauenrechte/assets/images/modul-logo.jpg
+        tags: [Français]
+      - url: https://raw.githubusercontent.com/LiaPress/droits-femmes-loi-103-13/main/materials/2-gesetz-103-13/README.fr.md
+        path: materials/2-gesetz-103-13
+        title: "Module 2 · Loi 103-13"
+        comment: Salma, enseignante, est menacée après son divorce. À partir de son cas, Samira Bennani explique ce que la loi 103-13 change pour la police et la gendarmerie. Environ 8 minutes, puis un quiz.
+        logo: https://raw.githubusercontent.com/LiaPress/droits-femmes-loi-103-13/main/materials/2-gesetz-103-13/assets/images/modul-logo.jpg
+        tags: [Français]
+      - url: https://raw.githubusercontent.com/LiaPress/droits-femmes-loi-103-13/main/materials/3-praxis-der-betreuung/README.fr.md
+        path: materials/3-praxis-der-betreuung
+        title: "Module 3 · La prise en charge en pratique"
+        comment: Imane arrive un soir au poste avec son frère. Vous décidez de la suite – écouter, protéger, orienter. Environ 8 minutes, puis un quiz.
+        logo: https://raw.githubusercontent.com/LiaPress/droits-femmes-loi-103-13/main/materials/3-praxis-der-betreuung/assets/images/modul-logo.jpg
+        tags: [Français]
+
+  # ----------------------------------------------------------------- German
+  - html: <span id="deutsch" class="lang-anchor"></span>
+  - title: Deutsch
+    comment: >
+      Selbstlernkurs für Bedienstete von Polizei und Gendarmerie in Marokko, die Frauen
+      nach Gewalt aufnehmen. Drei Module von etwa acht Minuten, jedes mit einem
+      Abschlussquiz. Originalfassung.
+    grid: true
+    collection:
+      - url: https://raw.githubusercontent.com/LiaPress/droits-femmes-loi-103-13/main/materials/1-menschen-und-frauenrechte/README.md
+        path: materials/1-menschen-und-frauenrechte
+        title: "Modul 1 · Menschen- und Frauenrechte"
+        comment: Begleiten Sie Khadija, die vor einigen Jahren auf eine Wache kam. Als Rachid oder Nadia treffen Sie drei Entscheidungen – jede hat Folgen. Etwa 8 Minuten, danach ein Quiz mit 6 Fragen.
+        logo: https://raw.githubusercontent.com/LiaPress/droits-femmes-loi-103-13/main/materials/1-menschen-und-frauenrechte/assets/images/modul-logo.jpg
+        tags: [Deutsch]
+      - url: https://raw.githubusercontent.com/LiaPress/droits-femmes-loi-103-13/main/materials/2-gesetz-103-13/README.md
+        path: materials/2-gesetz-103-13
+        title: "Modul 2 · Gesetz 103-13"
+        comment: Salma, Lehrerin, wird nach ihrer Scheidung bedroht. An ihrem Fall erklärt Samira Bennani, was das Gesetz 103-13 für Polizei und Gendarmerie bedeutet. Etwa 8 Minuten, danach ein Quiz.
+        logo: https://raw.githubusercontent.com/LiaPress/droits-femmes-loi-103-13/main/materials/2-gesetz-103-13/assets/images/modul-logo.jpg
+        tags: [Deutsch]
+      - url: https://raw.githubusercontent.com/LiaPress/droits-femmes-loi-103-13/main/materials/3-praxis-der-betreuung/README.md
+        path: materials/3-praxis-der-betreuung
+        title: "Modul 3 · Praxis der Betreuung"
+        comment: Imane kommt abends mit ihrem Bruder auf die Dienststelle. Sie entscheiden, was als Nächstes geschieht – zuhören, schützen, weitervermitteln. Etwa 8 Minuten, danach ein Quiz.
+        logo: https://raw.githubusercontent.com/LiaPress/droits-femmes-loi-103-13/main/materials/3-praxis-der-betreuung/assets/images/modul-logo.jpg
+        tags: [Deutsch]

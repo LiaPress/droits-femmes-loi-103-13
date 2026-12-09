@@ -1,0 +1,82 @@
+# Builds the overview page (project.yaml) with downloads for every module and language
+# and deploys it to GitHub Pages.  Settings → Pages: deploy from branch gh-pages.
+#
+# Downloads: SCORM 1.2 (Moodle 4/5, embedded), SCORM 2004 (ILIAS, iframe), xAPI.
+# Two exporter runs, because SCORM 1.2 and SCORM 2004 need different SCORM modes:
+#   run 1 builds only the SCORM 2004 packages with --scorm-iframe,
+#   run 2 builds the page and the rest with --scorm-embed and reuses the SCORM 2004
+#   packages from run 1 (--project-generate-cache never rebuilds an existing file).
+
+name: Deploy project website
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '0 3 * * 1'        # weekly: rebuild the downloads
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  deploy:
+    runs-on: ubuntu-24.04
+    env:
+      # liaex writes assets/<format>/ into its working directory: keep that out of the repo
+      SITE_DIR: /tmp/lia-site
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+
+      - name: Install LiaScript Exporter
+        run: npm install -g @liascript/exporter
+
+      - name: Prepare site directory and cache week
+        id: week
+        run: |
+          mkdir -p "$SITE_DIR"
+          echo "week=$(date -u +%G-%V)" >> "$GITHUB_OUTPUT"
+
+      - name: Restore generated downloads
+        uses: actions/cache@v6
+        with:
+          path: /tmp/lia-site/assets
+          # cached files are never rebuilt; a new key every week or commit refreshes them
+          key: lia-assets-${{ github.sha }}-${{ steps.week.outputs.week }}
+
+      - name: SCORM 2004 for ILIAS (iframe)
+        working-directory: /tmp/lia-site
+        run: |
+          liaex -i "$GITHUB_WORKSPACE/project.yaml" -f project -o index \
+            --project-generate-scorm2004 \
+            --scorm-iframe --scorm-masteryScore 80 --scorm-storage suspend \
+            --project-generate-cache
+
+      - name: Page, SCORM 1.2 for Moodle (embedded) and xAPI
+        working-directory: /tmp/lia-site
+        run: |
+          liaex -i "$GITHUB_WORKSPACE/project.yaml" -f project -o index \
+            --project-search \
+            --project-generate-scorm12 \
+            --project-generate-scorm2004 \
+            --project-generate-xapi \
+            --scorm-embed --scorm-masteryScore 80 --scorm-storage suspend \
+            --project-generate-cache
+
+      - name: Collect files to publish
+        run: |
+          mkdir -p public
+          # index.html, assets/ and theme.css (copied from `link:`)
+          cp -r "$SITE_DIR"/. public/
+
+      - name: Deploy to GitHub Pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: gh-pages
+          publish_dir: public
+          force_orphan: true

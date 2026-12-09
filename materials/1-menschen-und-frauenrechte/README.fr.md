@@ -17,7 +17,7 @@ translation: Arabe    README.ar.md
 
 # Droits humains et droits des femmes
 
-![Un bureau dans un poste ; de l’autre côté, une chaise vide dans la lumière chaude du matin ; par la fenêtre, une oliveraie.](assets/images/titelbild.png)
+![Un bureau dans un poste ; de l’autre côté, une chaise vide dans la lumière chaude du matin ; par la fenêtre, une oliveraie.](assets/images/titelbild.jpg)
 
                                  --{{0}}--
 Bienvenue dans le module 1. Vous accompagnez Khadija, une femme qui s’est présentée il y a quelques années dans un poste. Vous êtes vous-même de service, en tant que Rachid ou en tant que Nadia, et vous prenez trois décisions. Un parcours dure environ huit minutes, puis vient un quiz de six questions. Il est question de violence au sein de la famille, mais aucune violence n’est montrée. Vous pouvez faire une pause à tout moment. Et si vous êtes vous-même concernée ou concerné : personne ne devrait porter cela seul. Le service psychologique de votre institution offre un soutien confidentiel ; les centres d’écoute pour femmes peuvent aussi vous aider.
@@ -44,11 +44,11 @@ L’histoire commence à la page « L’histoire de Khadija ».
 story modul1-fr "Khadija – Module 1"
 lang fr-FR
 option tts=on dim=on hint=on
-bg   empfang     assets/images/hintergrund-empfang.png        alt="Vue par-dessus votre bureau sur l’accueil d’un poste : une chaise vide, un verre de thé, une fenêtre à la lumière du jour"
-bg   gespraech   assets/images/hintergrund-gespraechsraum.png alt="Une salle d’entretien calme avec une petite table, deux chaises, une plante et une fenêtre à la lumière chaude"
-bg   dorf        assets/images/hintergrund-olivenhain.png     alt="Une oliveraie dans les collines près de Sefrou, au loin un petit village dans la lumière du matin"
-bg   kooperative assets/images/hintergrund-kooperative.png    alt="La salle lumineuse d’une coopérative de femmes, avec de l’huile d’olive, des étagères et une grande table"
-bg   stadt       assets/images/hintergrund-stadt-schule.png   alt="Une rue calme en ville, avec l’entrée d’une école le matin"
+bg   empfang     assets/images/hintergrund-empfang.jpg        alt="Vue par-dessus votre bureau sur l’accueil d’un poste : une chaise vide, un verre de thé, une fenêtre à la lumière du jour"
+bg   gespraech   assets/images/hintergrund-gespraechsraum.jpg alt="Une salle d’entretien calme avec une petite table, deux chaises, une plante et une fenêtre à la lumière chaude"
+bg   dorf        assets/images/hintergrund-olivenhain.jpg     alt="Une oliveraie dans les collines près de Sefrou, au loin un petit village dans la lumière du matin"
+bg   kooperative assets/images/hintergrund-kooperative.jpg    alt="La salle lumineuse d’une coopérative de femmes, avec de l’huile d’olive, des étagères et une grande table"
+bg   stadt       assets/images/hintergrund-stadt-schule.jpg   alt="Une rue calme en ville, avec l’entrée d’une école le matin"
 image achten_symbol        assets/images/symbol-achten.png        type=courseimage height=0.24 y=0.39 alt="Symbole de respecter : une main ouverte"
 image schuetzen_symbol     assets/images/symbol-schuetzen.png     type=courseimage height=0.24 y=0.39 alt="Symbole de protéger : un bouclier"
 image gewaehrleisten_symbol assets/images/symbol-gewaehrleisten.png type=courseimage height=0.24 y=0.39 alt="Symbole de garantir : une porte ouverte avec de la lumière"

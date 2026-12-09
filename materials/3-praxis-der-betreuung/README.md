@@ -17,7 +17,7 @@ translation: Französisch README.fr.md
 
 # Praxis der Betreuung
 
-![Ein Schreibtisch und ein leerer Besucherstuhl im warm beleuchteten Empfang einer Dienststelle. Vor dem Fenster dämmert es.](assets/images/hintergrund-empfang-abend.png)
+![Ein Schreibtisch und ein leerer Besucherstuhl im warm beleuchteten Empfang einer Dienststelle. Vor dem Fenster dämmert es.](assets/images/hintergrund-empfang-abend.jpg)
 
                                  --{{0}}--
 Willkommen zu Modul 3. Sie lernen Imane kennen. Sie kommt am Abend mit ihrem Bruder auf die Dienststelle. Sie tun Dienst als Rachid bei der Gendarmerie oder als Nadia bei der Polizei und entscheiden, was als Nächstes geschieht. Das Modul dauert etwa acht Minuten, danach folgt ein Quiz mit sechs Fragen. Es geht um Gewalt in der Ehe. Eine Frau erzählt, dass ihr Mann sie gewürgt und ihr mit dem Tod gedroht hat. Gezeigt wird keine Gewalt. Sie können jederzeit anhalten. Und wenn Sie selbst betroffen sind: Sie sind nicht allein. Vertrauliche Hilfe bietet der psychologische Dienst Ihrer Institution, außerdem helfen Beratungsstellen für Frauen und das Hilfetelefon für Frauen 8350.
@@ -46,9 +46,9 @@ story modul3 "Imane – Modul 3"
 lang de-DE
 option tts=on dim=on hint=on
 // Samira und die Symbole stammen aus Modul 1 und liegen lokal im Lernpaket.
-bg   empfang   assets/images/hintergrund-empfang-abend.png       alt="Blick über den Schreibtisch zum Besucherstuhl. Drinnen brennt warmes Licht, draußen dämmert es."
-bg   gespraech assets/images/hintergrund-gespraechsraum-abend.png alt="Ein ruhiger Gesprächsraum mit geschlossener Tür, zwei Stühlen und einer Wasserkaraffe. Am Fenster ist der Abendhimmel zu sehen."
-bg   stadt     assets/images/hintergrund-imanes-quartier.png     alt="Eine ruhige Gasse im Morgenlicht mit einem kleinen Laden und einer blaugrünen Markise."
+bg   empfang   assets/images/hintergrund-empfang-abend.jpg       alt="Blick über den Schreibtisch zum Besucherstuhl. Drinnen brennt warmes Licht, draußen dämmert es."
+bg   gespraech assets/images/hintergrund-gespraechsraum-abend.jpg alt="Ein ruhiger Gesprächsraum mit geschlossener Tür, zwei Stühlen und einer Wasserkaraffe. Am Fenster ist der Abendhimmel zu sehen."
+bg   stadt     assets/images/hintergrund-imanes-quartier.jpg     alt="Eine ruhige Gasse im Morgenlicht mit einem kleinen Laden und einer blaugrünen Markise."
 image achten_symbol         assets/images/symbol-achten.png         type=courseimage height=0.24 y=0.39 alt="Symbol für achten: eine offene Hand"
 image schuetzen_symbol      assets/images/symbol-schuetzen.png      type=courseimage height=0.24 y=0.39 alt="Symbol für schützen: ein Schutzschild"
 image gewaehrleisten_symbol assets/images/symbol-gewaehrleisten.png type=courseimage height=0.24 y=0.39 alt="Symbol für gewährleisten: eine offene Tür mit Licht"

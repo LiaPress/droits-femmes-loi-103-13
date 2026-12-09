@@ -17,7 +17,7 @@ translation: Arabe    README.ar.md
 
 # La prise en charge en pratique
 
-![Un bureau et une chaise vide pour les visiteurs, dans l’accueil d’un poste éclairé d’une lumière chaude. Dehors, la nuit tombe.](assets/images/hintergrund-empfang-abend.png)
+![Un bureau et une chaise vide pour les visiteurs, dans l’accueil d’un poste éclairé d’une lumière chaude. Dehors, la nuit tombe.](assets/images/hintergrund-empfang-abend.jpg)
 
                                  --{{0}}--
 Bienvenue dans le module 3. Vous faites la connaissance d’Imane. Elle arrive le soir au poste avec son frère. Vous êtes de service en tant que Rachid à la gendarmerie ou en tant que Nadia à la police, et vous décidez de la suite. Le module dure environ huit minutes, puis vient un quiz de six questions. Il est question de violence conjugale. Une femme raconte que son mari lui a serré le cou et l’a menacée de mort. Aucune violence n’est montrée. Vous pouvez faire une pause à tout moment. Et si vous êtes vous-même concernée ou concerné : personne ne devrait porter cela seul. Le service psychologique de votre institution offre un soutien confidentiel ; les centres d’écoute pour femmes et la ligne d’écoute pour les femmes 8350 peuvent aussi vous aider.
@@ -46,9 +46,9 @@ story modul3-fr "Imane – Module 3"
 lang fr-FR
 option tts=on dim=on hint=on
 // Samira et les symboles viennent du module 1 et se trouvent en local dans le paquet de cours.
-bg   empfang   assets/images/hintergrund-empfang-abend.png       alt="Vue par-dessus le bureau sur la chaise des visiteurs. À l’intérieur, une lumière chaude ; dehors, la nuit tombe."
-bg   gespraech assets/images/hintergrund-gespraechsraum-abend.png alt="Une salle d’entretien calme, porte fermée, avec deux chaises et une carafe d’eau. Par la fenêtre, on voit le ciel du soir."
-bg   stadt     assets/images/hintergrund-imanes-quartier.png     alt="Une ruelle calme dans la lumière du matin, avec une petite boutique et un store bleu-vert."
+bg   empfang   assets/images/hintergrund-empfang-abend.jpg       alt="Vue par-dessus le bureau sur la chaise des visiteurs. À l’intérieur, une lumière chaude ; dehors, la nuit tombe."
+bg   gespraech assets/images/hintergrund-gespraechsraum-abend.jpg alt="Une salle d’entretien calme, porte fermée, avec deux chaises et une carafe d’eau. Par la fenêtre, on voit le ciel du soir."
+bg   stadt     assets/images/hintergrund-imanes-quartier.jpg     alt="Une ruelle calme dans la lumière du matin, avec une petite boutique et un store bleu-vert."
 image achten_symbol         assets/images/symbol-achten.png         type=courseimage height=0.24 y=0.39 alt="Symbole de respecter : une main ouverte"
 image schuetzen_symbol      assets/images/symbol-schuetzen.png      type=courseimage height=0.24 y=0.39 alt="Symbole de protéger : un bouclier"
 image gewaehrleisten_symbol assets/images/symbol-gewaehrleisten.png type=courseimage height=0.24 y=0.39 alt="Symbole de garantir : une porte ouverte avec de la lumière"

@@ -18,7 +18,7 @@ translation: الإنجليزية README.en.md
 
 # حقوق الإنسان وحقوق المرأة
 
-![مكتب في مركز للشرطة أو الدرك، وفي الجهة المقابلة كرسي فارغ في ضوء الصباح الدافئ، ومن النافذة يظهر حقل زيتون.](assets/images/titelbild.png)
+![مكتب في مركز للشرطة أو الدرك، وفي الجهة المقابلة كرسي فارغ في ضوء الصباح الدافئ، ومن النافذة يظهر حقل زيتون.](assets/images/titelbild.jpg)
 
                                  --{{0}}--
 مرحبًا بكم في الوحدة الأولى. سترافقون خديجة، وهي امرأة جاءت قبل بضع سنوات إلى أحد المراكز. أنتم أنفسكم في الخدمة، في دور رشيد أو في دور نادية، وتتخذون ثلاثة قرارات. يستغرق المسار الواحد نحو ثماني دقائق، ثم يليه اختبار من ستة أسئلة. يتناول الموضوع العنف داخل الأسرة، لكن لا يُعرض أي عنف. يمكنكم التوقف في أي وقت. وإذا كنتم أنتم أنفسكم معنيين بذلك: لستم وحدكم. تقدّم مصلحة الدعم النفسي في مؤسستكم دعمًا سريًا، كما تساعد مراكز الاستماع للنساء.
@@ -45,11 +45,11 @@ __طريقة استخدام القصة:__
 story modul1-ar "خديجة – الوحدة 1"
 lang ar
 option tts=on dim=on hint=on dir=rtl
-bg   empfang     assets/images/hintergrund-empfang.png        alt="منظر من فوق مكتبك نحو منطقة الاستقبال في مركز: كرسي فارغ، كأس شاي، نافذة يدخل منها ضوء النهار"
-bg   gespraech   assets/images/hintergrund-gespraechsraum.png alt="غرفة مقابلة هادئة فيها طاولة صغيرة وكرسيان ونبتة ونافذة بضوء دافئ"
-bg   dorf        assets/images/hintergrund-olivenhain.png     alt="حقل زيتون في التلال قرب صفرو، وفي الخلفية قرية صغيرة في ضوء الصباح"
-bg   kooperative assets/images/hintergrund-kooperative.png    alt="قاعة مضيئة في تعاونية نسائية، فيها زيت زيتون ورفوف وطاولة كبيرة"
-bg   stadt       assets/images/hintergrund-stadt-schule.png   alt="شارع هادئ في مدينة، ومدخل مدرسة في الصباح"
+bg   empfang     assets/images/hintergrund-empfang.jpg        alt="منظر من فوق مكتبك نحو منطقة الاستقبال في مركز: كرسي فارغ، كأس شاي، نافذة يدخل منها ضوء النهار"
+bg   gespraech   assets/images/hintergrund-gespraechsraum.jpg alt="غرفة مقابلة هادئة فيها طاولة صغيرة وكرسيان ونبتة ونافذة بضوء دافئ"
+bg   dorf        assets/images/hintergrund-olivenhain.jpg     alt="حقل زيتون في التلال قرب صفرو، وفي الخلفية قرية صغيرة في ضوء الصباح"
+bg   kooperative assets/images/hintergrund-kooperative.jpg    alt="قاعة مضيئة في تعاونية نسائية، فيها زيت زيتون ورفوف وطاولة كبيرة"
+bg   stadt       assets/images/hintergrund-stadt-schule.jpg   alt="شارع هادئ في مدينة، ومدخل مدرسة في الصباح"
 image achten_symbol        assets/images/symbol-achten.png        type=courseimage height=0.24 y=0.39 alt="رمز الاحترام: يد مفتوحة"
 image schuetzen_symbol     assets/images/symbol-schuetzen.png     type=courseimage height=0.24 y=0.39 alt="رمز الحماية: درع"
 image gewaehrleisten_symbol assets/images/symbol-gewaehrleisten.png type=courseimage height=0.24 y=0.39 alt="رمز الضمان: باب مفتوح يدخل منه الضوء"
