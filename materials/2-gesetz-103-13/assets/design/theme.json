@@ -1,0 +1,28 @@
+{
+  "name": "Olive & Terrakotta",
+  "source": "journal.md → Visual Identity (17.10.2026)",
+  "mood": "ruhig, respektvoll, warm, alltagsnah",
+  "fonts": {
+    "body": "'Noto Sans', 'Noto Sans Arabic', sans-serif",
+    "heading": "'Noto Sans', 'Noto Sans Arabic', sans-serif",
+    "mono": "'Noto Sans Mono', monospace",
+    "google": ["Noto Sans:wght@400;600;700", "Noto Sans Arabic:wght@400;600;700", "Noto Sans Mono:wght@400;600"],
+    "heading_weight": 700
+  },
+  "light": {
+    "background": "#FAF6EE",
+    "text": "#2B2622",
+    "accent": "#A64D29",
+    "surface": "#F1E8D8",
+    "surface_strong": "#E9DCC6"
+  },
+  "dark": "auto",
+  "heading_color": { "light": "#4F5B2E", "dark": "#C9D3A8" },
+  "shape": {
+    "radius": "0.6rem",
+    "radius_small": "0.4rem",
+    "radius_large": "1rem",
+    "shadow": "0 0.2rem 1rem rgba(43,38,34,.08)"
+  },
+  "extra_css": ":root.lia-variant-light .lia-slide__content a:not(.lia-btn) { color: #3E6A8A; }\n:root.lia-variant-light .lia-slide__content a:not(.lia-btn):hover { color: #2E5270; }"
+}

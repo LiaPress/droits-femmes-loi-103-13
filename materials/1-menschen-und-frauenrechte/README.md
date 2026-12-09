@@ -7,6 +7,8 @@ narrator: Deutsch Female
 comment:  Modul 1 des Kurses „Droits humains, droits des femmes et Loi 103-13“ – Menschen- und Frauenrechte als Verpflichtung, die Marokko selbst eingegangen ist. Teaser-Fassung, zunächst auf Deutsch.
 import:   https://raw.githubusercontent.com/LiaTemplates/pixijs/0.5.1/README.md
 script:   ./assets/portraits/portrait-animation.js
+link:     https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&family=Noto+Sans+Arabic:wght@400;600;700&family=Noto+Sans+Mono:wght@400;600&display=swap
+link:     ./assets/design/design.css
 
 translation: Arabisch    README.ar.md
 translation: Englisch    README.en.md

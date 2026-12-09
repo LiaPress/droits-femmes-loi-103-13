@@ -8,6 +8,8 @@ narrator: Arabic Female
 comment:  الوحدة 1 من دورة «Droits humains, droits des femmes et Loi 103-13» – حقوق الإنسان وحقوق المرأة بوصفها التزامًا قطعه المغرب على نفسه. نسخة تمهيدية مترجمة عن الألمانية (مسودة ترجمة، تحتاج إلى مراجعة).
 import:   https://raw.githubusercontent.com/LiaTemplates/pixijs/0.5.1/README.md
 script:   ./assets/portraits/portrait-animation.js
+link:     https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&family=Noto+Sans+Arabic:wght@400;600;700&family=Noto+Sans+Mono:wght@400;600&display=swap
+link:     ./assets/design/design.css
 
 translation: الفرنسية   README.fr.md
 translation: الألمانية  README.md

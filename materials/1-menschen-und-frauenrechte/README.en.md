@@ -7,6 +7,8 @@ narrator: UK English Female
 comment:  Module 1 of the course “Droits humains, droits des femmes et Loi 103-13” – human rights and women’s rights as a commitment Morocco has made itself. Teaser version, translated from German (draft translation, to be reviewed).
 import:   https://raw.githubusercontent.com/LiaTemplates/pixijs/0.5.1/README.md
 script:   ./assets/portraits/portrait-animation.js
+link:     https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&family=Noto+Sans+Arabic:wght@400;600;700&family=Noto+Sans+Mono:wght@400;600&display=swap
+link:     ./assets/design/design.css
 
 translation: Arabic README.ar.md
 translation: French README.fr.md
