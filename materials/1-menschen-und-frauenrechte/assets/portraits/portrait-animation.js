@@ -9,6 +9,11 @@
   const current = document.currentScript?.src || '';
   let courseURL = '';
   try { courseURL = decodeURIComponent(location.search.slice(1)).split('#')[0]; } catch {}
+  // H5P (H5P.LiaScript) runs the course in an iframe whose address is the runtime
+  // folder; the course file is passed as LIA.defaultCourseURL instead.
+  if (!/^https?:/i.test(courseURL) && global.LIA?.defaultCourseURL) {
+    try { courseURL = new URL(global.LIA.defaultCourseURL, location.href).href; } catch {}
+  }
   const root = /^https?:/i.test(current)
     ? new URL('.', current)
     : new URL('./assets/portraits/', /^https?:/i.test(courseURL) ? courseURL : document.baseURI);
